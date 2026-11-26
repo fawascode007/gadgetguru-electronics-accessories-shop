@@ -5,6 +5,7 @@ from app.gadget_shop import GadgetShop
 from app.ui import main_menu
 
 
+# Initialize the shop and run the main console loop.
 def main():
     """Start the GadgetGuru console application."""
     shop = GadgetShop("gadgets.csv")

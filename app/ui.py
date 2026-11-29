@@ -280,6 +280,29 @@ def customer_order(shop, cart, state):
     cart.clear()
 
 
+# Display customer options and route choices until the customer goes back.
+def customer_menu(shop, cart, state):
+    while True:
+        print("\n--- Customer Menu ---")
+        print("1. View menu   2. Search   3. Add to cart")
+        print("4. View cart   5. Place order   6. Back")
+        choice = input("Enter choice: ").strip()
+        if choice == "1":
+            customer_view(shop)
+        elif choice == "2":
+            customer_search(shop)
+        elif choice == "3":
+            customer_add(shop, cart)
+        elif choice == "4":
+            customer_cart(cart)
+        elif choice == "5":
+            customer_order(shop, cart, state)
+        elif choice == "6":
+            break
+        else:
+            print("Invalid choice. Please choose 1-6.")
+
+
 # --- Main Menu Flow (FR1) ---
 
 def main_menu(shop):
